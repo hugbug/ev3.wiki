@@ -1,9 +1,11 @@
 This article has become possible thanks to the blog post [How to use a PS3 Gamepad with MicroPython on the EV3 brick](https://antonsmindstorms.com/2019/06/16/how-to-use-a-ps3-gamepad-with-micropython-on-the-ev3-brick/) by Anton Vanhoucke.
 
+You should have the Xbox One Controller connected to the EV3 brick already. Please see [Connecting Xbox One Controller to EV3 (EV3DEV or LEGO MicroPython)](https://github.com/hugbug/ev3/wiki/Connecting-Xbox-One-Controller-to-EV3-(EV3DEV-or-LEGO-MicroPython)) for details.
+
 An example script to control a typical tank robot with two motors can be found in
 [tank.py](https://github.com/hugbug/ev3/blob/master/xbox-tank/tank.py).
 
-Our script reads controller events from the virtual file `/dev/input/event2`:
+The script reads controller events from the virtual file `/dev/input/event2`:
 
 ```python
 # Find the Xbox Controller :
