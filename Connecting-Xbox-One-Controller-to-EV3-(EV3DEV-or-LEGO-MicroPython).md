@@ -2,7 +2,7 @@ This article explains how to connect **Xbox One Controller** to LEGO EV3 running
 
 ## Connect to the EV3 brick
 
-From your PC start a terminal connection to the EV3 brick. Please see [Connecting ev3dev to the internet and other devices](https://www.ev3dev.org/docs/networking/) and [Connecting to Ev3dev Using SSH](https://www.ev3dev.org/docs/tutorials/connecting-to-ev3dev-with-ssh/) for details.
+From your PC start a terminal connection to the EV3 brick. Please see [Connecting to Ev3dev Using SSH](https://www.ev3dev.org/docs/tutorials/connecting-to-ev3dev-with-ssh/) for details.
 
 ## Configuring Bluetooth 
 
