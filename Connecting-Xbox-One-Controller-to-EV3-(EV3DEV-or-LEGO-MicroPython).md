@@ -1,5 +1,9 @@
 This article explains how to connect **Xbox One Controller** to LEGO EV3 running EV3DEV firmware image. This applies to LEGO Micropython firmware image as well since it is based on EV3DEV. In fact I did this on LEGO MicroPython firmware but assume it works on native EV3DEV just as good.
 
+## Connect to the EV3 brick
+
+From your PC start a terminal connection to the EV3 brick. Please see [Connecting ev3dev to the internet and other devices](https://www.ev3dev.org/docs/networking/) and [Connecting to Ev3dev Using SSH](https://www.ev3dev.org/docs/tutorials/connecting-to-ev3dev-with-ssh/) for details.
+
 ## Configuring Bluetooth 
 
 First we need to disable [Enhanced Retransmission Mode (ERTM)](https://bugs.launchpad.net/ubuntu/+source/gnome-control-center/+bug/1750146). This is achieved by creating a text file `/sys/module/bluetooth/parameters/disable_ertm` containing just one character `1`. This file has to be created every time the brick boots. Since we don't want to do that manually every time we can use tool `sysfsutils` to automate creating of the file on system boot.
