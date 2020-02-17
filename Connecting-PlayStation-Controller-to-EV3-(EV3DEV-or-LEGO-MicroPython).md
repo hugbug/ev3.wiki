@@ -1,9 +1,9 @@
 This article explains how to connect **PlayStation (Sixaxis, DualShock) Controller** to LEGO EV3 running EV3DEV firmware image. This applies to LEGO Micropython firmware image as well since it is based on EV3DEV. In fact I did this on LEGO MicroPython firmware but assume it works on native EV3DEV just as good.
 
 ## Credits
-This documentation page is based on article [Bluetooth PS3 gamepad in Python](https://www.ev3dev.org/docs/tutorials/using-ps3-sixaxis/) by Anton Vanhoucke.
+The following instructions for PS3 controller are from the article [Bluetooth PS3 gamepad in Python](https://www.ev3dev.org/docs/tutorials/using-ps3-sixaxis/) by Anton Vanhoucke.
 
-## Connect to the EV3 brick
+## Connect PS3 controller to the EV3 brick
 The PS3 pairing process in Brickman is a little strange, but works fine. Stick exactly to these steps:
 
 - On the EV3 brick go to ‘Wireless and Networks’ > ‘Bluetooth’
@@ -14,3 +14,6 @@ The PS3 pairing process in Brickman is a little strange, but works fine. Stick e
 - Press the PS3 button on the gamepad.
 - The brick now asks “Authorize service HID?” Press “Accept”
 - You’re done! Whenever you press the PS3 button on the gamepad now, it will try to connect to the EV3 brick. Nice!
+
+## Connect PS4 controller to the EV3 brick
+I don't have a PS4 controller to try but I know from other blog posts that the controller works with EV3DEV. No step by step instructions were provided. I assume the controller can be connected directly via BrickMan software on the EV3 brick. Please let me know via issue tracker if there are any specifics to mention here.
