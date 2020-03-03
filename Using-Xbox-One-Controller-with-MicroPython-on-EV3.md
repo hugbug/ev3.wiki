@@ -53,3 +53,6 @@ For buttons the range `0..1` means the value `1` is generated when the button is
 ![Xbox One Controller Event Scheme](https://github.com/hugbug/ev3/blob/master/xbox-doc/xboxcontroller-scheme.png)
 
 Another example is the program [xbox-info.py](https://github.com/hugbug/ev3/blob/master/xbox-info/xbox-info.py) which detects all buttons and prints their names along with values.
+
+## Further reading
+[Reading gamepad events and doing other work at the same time in MicroPython on EV3](https://github.com/hugbug/ev3/wiki/Reading-gamepad-events-and-doing-other-work-at-the-same-time-in-MicroPython-on-EV3).
